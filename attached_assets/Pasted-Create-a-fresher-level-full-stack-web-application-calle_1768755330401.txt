@@ -1,0 +1,92 @@
+Create a fresher-level full-stack web application called
+"DevConnect – Developer Community Platform".
+
+TECH STACK:
+- Frontend: React.js (functional components, hooks)
+- Styling: Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB with Mongoose
+- Authentication: JWT (JSON Web Tokens)
+
+FUNCTIONAL REQUIREMENTS:
+
+1. User Authentication & Profiles
+- User registration (name, email, password)
+- User login with JWT authentication
+- Password hashing using bcrypt
+- Auth middleware to protect routes
+- Basic user profile (name, email, bio)
+
+2. Post Management (CRUD)
+- Users can create a post (title, content)
+- Users can edit and delete their own posts
+- Posts should store:
+  - Author (user reference)
+  - Created timestamp
+- Only authenticated users can create posts
+
+3. Feed / Timeline
+- Display all posts in a feed
+- Show post content, author name, and created date
+- Show newest posts first
+
+4. Comment System
+- Users can add comments to posts
+- Each comment stores:
+  - Comment text
+  - Author reference
+  - Timestamp
+- Display comments under each post
+
+5. RESTful API Structure
+Include endpoints for:
+- User registration
+- User login
+- Get user profile
+- Create post
+- Get all posts
+- Update post
+- Delete post
+- Add comment to post
+
+6. Backend Architecture
+- Proper folder structure:
+  - routes
+  - controllers
+  - models
+  - middleware
+- JWT authentication middleware
+- Centralized error handling
+- Use environment variables (.env)
+
+7. Database Design
+- User schema with post references
+- Post schema referencing user
+- Comment schema embedded or referenced inside posts
+
+8. Frontend (React + Tailwind)
+- Pages:
+  - Login
+  - Register
+  - Feed
+  - Profile
+- Protected routes for authenticated users
+- Forms with basic validation
+- Responsive layout using Tailwind CSS
+
+9. Additional Requirements
+- Clean and readable code
+- Beginner-friendly logic
+- Add comments explaining key logic
+- README.md explaining:
+  - Project overview
+  - Tech stack
+  - Features
+  - API endpoints
+  - How to run the app
+
+IMPORTANT:
+- Keep the project interview-ready
+- Avoid advanced features like real-time sockets or Redux
+- No microservices or complex architecture
+- Generate the complete working project in one go
